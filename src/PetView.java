@@ -8,16 +8,22 @@ public class PetView {
     }
 
     public void hasPetMenu(){
-        System.out.println("1. Feed Pet");
-        System.out.println("2. Play with Pet");
-        System.out.println("3. Exit");
         System.out.println("\n==============================");
-        System.out.println("STATUS: " ); //petName
-        System.out.println("Hunger: "  " | Happiness: "  " | Energy: " );
+        System.out.println("STATUS: | is wearing: " ); //petName /asleep or awake
+        System.out.println("Hunger: "  " | Thirst:  " );
+        System.out.println("Happiness: "  " | Energy: " );
         System.out.println("==============================");
+        System.out.println("1. Feed ");
+        System.out.println("2. Give water");
+        System.out.println("3. Play with Pet");
+        System.out.println("4. Put on/ take off shirt");
+        System.out.println("5. Put on/ take off hat");
+        System.out.println("6. Put on/ take off sunglasses");
+        System.out.println("0. Exit");
+
     }
     public void noPetMenu(){
-        System.out.println("\n--- Virtual Pet Menu ---");
+        System.out.println("\n--- Virtual Pet Sim ---");
         System.out.println("1. Create Pet");
         System.out.println("2. Exit");
 

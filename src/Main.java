@@ -15,7 +15,7 @@ public class Main {
             // Status is now automatically displayed at the start of every loop iteration
             if (hasPet) {
                 System.out.println("\n==============================");
-                System.out.println("STATUS: " + petName);
+                System.out.println("STATUS: " + petName);//is wearing shirt, hat, sunglasses
                 System.out.println("Hunger: " + hunger + " | Happiness: " + happiness + " | Energy: " + energy);
                 System.out.println("==============================");
             }
@@ -45,16 +45,16 @@ public class Main {
                     System.out.println("Invalid choice.");
                 }
             } else {
-                if (choice.equals("1")) {
-                    hunger -= 15;
+                if (choice.equals("1")) {//if feed
+                    hunger -= 15;//hunger go down
                     if (hunger < 0) hunger = 0;
-                    happiness += 5;
+                    happiness += 5;//happiness go up
                     if (happiness > 100) happiness = 100;
                     System.out.println("You fed " + petName + ".");
-                } else if (choice.equals("2")) {
-                    happiness += 20;
+                } else if (choice.equals("2")) {//if play
+                    happiness += 20;//happiness go up
                     if (happiness > 100) happiness = 100;
-                    energy -= 15;
+                    energy -= 15;//energy go down
                     if (energy < 0) energy = 0;
                     System.out.println("You played with " + petName + ".");
                 } else if (choice.equals("3")) {
