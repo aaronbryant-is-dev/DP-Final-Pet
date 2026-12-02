@@ -6,4 +6,7 @@ public class PetControl {
         this.theModel = theModel;
         this.theView = theView;
     }
+    public void start(){
+
+    }
 }
