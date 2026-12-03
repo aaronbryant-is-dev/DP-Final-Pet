@@ -3,9 +3,12 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        PetModel petTest = new PetModel();
+        PetModel theModel = new PetModel();
+        PetView theView = new PetView();
+        PetControl viPet = new PetControl(theView, theModel);
 
-        System.out.println();
+        viPet.start();
+
 
     }
 }

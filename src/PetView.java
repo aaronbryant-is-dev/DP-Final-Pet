@@ -8,14 +8,8 @@ public class PetView {
     }
 
     public void hasPetMenu(){
-        System.out.println("\n==============================");
-        System.out.println("STATUS: " );//petName /asleep or awake
-        System.out.println("Is Wearing: " );
-        System.out.println("Hunger: ");
-        System.out.println("Thirst: ");
-        System.out.println("Happiness: " );
-        System.out.println("Energy: ");
-        System.out.println("==============================");
+
+        System.out.println("\n=== Virtual Pet Menu ===");
         System.out.println("1. Feed ");
         System.out.println("2. Give water");
         System.out.println("3. Play with Pet");
@@ -26,18 +20,24 @@ public class PetView {
 
     }
     public void noPetMenu(){
-        System.out.println("\n--- Virtual Pet ---");
+        System.out.println("\n=== Virtual Pet Menu ===");
         System.out.println("1. Create Pet");
-        System.out.println("2. Exit");
+        System.out.println("0. Exit");
 
     }
-    public void createPetName(){
+    public String createPetName(){
         System.out.print("Enter pet name: ");
-        String petName = scanner.nextLine();
+        if (scanner.hasNextLine()){
+            return scanner.nextLine();
+        }
+        return "";
     }
-    public void choiceInput(){
+    public String choiceInput(){
         System.out.print("Choice: ");
-        String choice = scanner.nextLine();
+        if (scanner.hasNextLine()){
+            return scanner.nextLine();
+        }
+        return "";
     }
 
     public void displayMessage(String msg) {

@@ -27,9 +27,24 @@ public class PetModel {
         this.shirt = false;
     }
     //clothes system
-    public void hatOn(){ hat = true;}
-    public void shirtOn(){ shirt = true;}
-    public void glassesOn(){ glasses = true;}
+    public void hatOn(){
+        if(hat){
+            System.out.println("Is wearing a hat. " );
+        }
+        System.out.println("No hat.");
+    }
+    public void shirtOn(){
+        if (shirt){
+            System.out.println("Is wearing a shirt.");
+        }
+        System.out.println("No shirt.");
+    }
+    public void glassesOn(){
+        if(glasses){
+            System.out.println(" Is wearing sunglasses.");
+        }
+        System.out.println("No sunglasses.");
+    }
 
     public boolean hasPet(){
         return hasPet;
@@ -48,10 +63,13 @@ public class PetModel {
         energy = 10;
         sleep = false;
     }
-    public String getName(){ return petName;}
-    public int getHunger(){ return hunger;}
-    public int getThirst(){ return thirst;}
-    public int getHappiness(){ return happiness;}
+    public String getName(){
+        System.out.println("======================");
+        return "Status of: " + petName;}
+    public String getHunger(){ return "Hunger: " + hunger;}
+    public String getThirst(){ return "Thirst: " + thirst;}
+    public String getHappiness(){ return "Happiness: " + happiness;}
+    public String getEnergy(){ return "Energy: " + energy;}
 
 
     public void feed(){
@@ -71,7 +89,7 @@ public class PetModel {
             System.out.println("Can't do that while sleeping.");
         }else {
             thirst -= 2;//thirst go down
-            if (hunger < 0) hunger = 0;
+            if (thirst < 0) thirst = 0;
             happiness += 2;//happiness go up
             if (happiness > 20) happiness = 20;
             System.out.println("You gave water to " + petName + ".");
